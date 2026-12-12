@@ -1,5 +1,9 @@
 # Bermuda
 
+<p align="center">
+  <img src="LogoText.jpg" alt="Bermuda Chess Engine" width="420">
+</p>
+
 Bermuda is a UCI-compatible chess engine written in C++17. It is an ongoing
 project for exploring engine search, evaluation, and playing strength.
 
@@ -59,15 +63,26 @@ xmake test
 ```
 
 The Texel/SPSA tuner and the paired tuning-and-strength workflow are documented
-in [TRIANGLE_TEST.md](TRIANGLE_TEST.md). The tuner design and implementation
-details are in [bermuda_texel_tuner_design.md](bermuda_texel_tuner_design.md).
-Parameter tuning is experimental: validate candidate weights with paired games
-before adopting them.
+in [TRIANGLE_TEST.md](TRIANGLE_TEST.md). Parameter tuning is experimental:
+validate candidate weights with paired games before adopting them.
 
 ## Documentation
 
 The [technical overview](ENGINE_TECHNICAL_OVERVIEW.md) describes the current
-evaluation, search, score conventions, and implementation structure.
+evaluation, search, score conventions, and implementation structure. For a
+beginner-oriented introduction, the eight-chapter *Inside Bermuda: A
+Beginner's Guide to Chess Engines* is available as PDFs:
+
+| Chapter | PDF |
+|---|---|
+| 1. Board Representation | [PDF](docs/bermuda-engine-book-ch01-board-representation.pdf) |
+| 2. Move Generation | [PDF](docs/bermuda-engine-book-ch02-move-generation.pdf) |
+| 3. Basic Search | [PDF](docs/bermuda-engine-book-ch03-basic-search.pdf) |
+| 4. Advanced Search | [PDF](docs/bermuda-engine-book-ch04-advanced-search.pdf) |
+| 5. Basic Handcrafted Evaluation | [PDF](docs/bermuda-engine-book-ch05-basic-hce.pdf) |
+| 6. Tapered Evaluation | [PDF](docs/bermuda-engine-book-ch06-tapered-evaluation.pdf) |
+| 7. NNUE Basics | [PDF](docs/bermuda-engine-book-ch07-nnue-basics.pdf) |
+| 8. Bermuda's Graph Neural Network | [PDF](docs/bermuda-engine-book-ch08-bermuda-gnn.pdf) |
 
 ## Acknowledgements
 
